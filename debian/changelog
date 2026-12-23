@@ -1,3 +1,9 @@
+lliurex-remote-agent (0.5) jammy; urgency=medium
+
+  * Dummy upgrade (only for tagging purpose)
+
+ -- Luis Garcia Gisbert <luisgg@gmail.com>  Wed, 23 Dec 2026 10:06:59 +0100
+
 lliurex-remote-agent (0.4) jammy; urgency=medium
 
   * Use Pre-Depends instead of Depends for 'anydesk-client' to prevent
